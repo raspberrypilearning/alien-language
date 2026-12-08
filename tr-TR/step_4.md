@@ -8,7 +8,7 @@
 
 İhtiyacınız olan örnekleri topladınız, şimdi bu örnekleri kullanarak makine öğrenimi modelinizi eğiteceksiniz.
 
---- görev ---
+--- task ---
 
 + Sol üst köşedeki **Projeye geri dön** seçeneğine tıklayın.
 
@@ -16,11 +16,11 @@
 
 + **Yeni makine öğrenimi modeli eğit** etiketli düğmeye tıklayın. Bu işlem birkaç dakika sürebilir. ![Yeni makine öğrenimi modeli eğit' yazan bir düğmeye işaret eden ok](images/train-new-model.png)
 
---- /görev ---
+--- /task ---
 
 Eğitim tamamlandıktan sonra, modelinizin icat ettiğiniz uzaylı kelimeleri ne kadar iyi tanıdığını test edebilirsiniz.
 
---- görev ---
+--- task ---
 
 + **Dinlemeye Başla** düğmesine tıklayın, ardından "sol" için uzaylı kelimenizi söyleyin.
 
@@ -28,7 +28,7 @@ Makine öğrenme modeliniz bunu tanırsa, ne söylediğinizi tahmin ederek ekran
 
 + Modelin, yabancı dilde yazdığınız "sağ" kelimesini de tanıyıp tanımadığını test edin.
 
---- /görev ---
+--- /task ---
 
 Modelin çalışma şeklinden memnun değilseniz, **Eğit** sayfasına geri dönün, daha fazla örnek ekleyin ve modelinizi tekrar eğitin.
 

@@ -8,7 +8,7 @@
 
 Öncelikle, arka plan gürültüsü örnekleri toplayacaksınız. Bu, makine öğrenimi modelinizin, tanıması için eğittiğiniz sesler ile bulunduğunuz ortamdaki arka plan gürültüsü arasındaki farkı ayırt etmesine yardımcı olacaktır.
 
---- görev ---
+--- task ---
 
 + **arka plan gürültüsü** içindeki **+ Örnek ekle** düğmesine tıklayın.
 
@@ -16,34 +16,34 @@
 
 + Kaydınızı kaydetmek için **Ekle** düğmesine tıklayın.
 
---- /görev ---
+--- /task ---
 
---- görev ---
+--- task ---
 
 + **En az sekiz adet arka plan gürültüsü örneği** elde edene kadar bu adımları tekrarlayın. ![İçinde 8 adet arka plan örneği bulunan kova](images/8-background.png)
 
---- /görev ---
+--- /task ---
 
 İki yabancı kelime icat edin — biri "sol" anlamına gelen bir kelime, diğeri "sağ" anlamına gelen bir kelime.
 
 Şimdi, makine öğrenme modelinizin bunları tanımayı öğrenmesi için her kelimeden sekiz örnek kaydedeceksiniz.
 
---- görev ---
+--- task ---
 
 + Ekranın sağ üst köşesindeki **+ Yeni etiket ekle** seçeneğine tıklayın ve `sol` adında bir etiket ekleyin.
 
---- /görev ---
+--- /task ---
 
---- görev ---
+--- task ---
 
 + Yeni `sol` etiketi için kutunun içindeki **+ Örnek ekle** seçeneğine tıklayın ve `sol` kelimesini söylerken kendinizi kaydedin.
 
 + **En az sekiz örnek** kaydedene kadar tekrarlayın.
 
---- /görev ---
+--- /task ---
 
---- görev ---
+--- task ---
 
 + **+ Yeni etiket ekle** seçeneğine tıklayarak `sağ` adlı başka bir etiket oluşturun ve "sağ" için uzaylı kelimenizin sekiz örneğini kaydedin.
 
---- /görev ---
+--- /task ---

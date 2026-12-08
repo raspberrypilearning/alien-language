@@ -6,7 +6,7 @@
   </div>
 </html>
 
---- görev ---
+--- task ---
 
 + Bir web tarayıcısında [machinelearningforkids.co.uk](https://machinelearningforkids.co.uk/){:target="_blank"} adresine gidin.
 
@@ -14,9 +14,9 @@
 
 + **Şimdi dene**ye tıklayın.
 
---- /görev ---
+--- /task ---
 
---- görev ---
+--- task ---
 
 + Üstteki menü çubuğunda **Projeler**'e tıklayın.
 
@@ -26,9 +26,9 @@
 
 + Artık projeler listesinde 'Uzaylı dili'ni görmelisiniz. Projeye tıklayın. ![Uzaylı dillerin listelendiği proje listesi](images/projects-list.png)
 
---- /görev ---
+--- /task ---
 
---- görev ---
+--- task ---
 
 + **Eğit** düğmesine tıklayın. ![Proje ana menüsü, eğit düğmesine işaret eden ok ile](images/project-train.png)
 
@@ -36,7 +36,7 @@
 
 ![Mikrofona izin vermenizi isteyen bir açılır pencere ve her ziyaret için izin verme seçeneğini gösteren bir ok](images/allow-microphone.png)
 
---- /görev ---
+--- /task ---
 
 
 

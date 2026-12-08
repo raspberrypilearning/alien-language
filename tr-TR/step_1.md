@@ -6,7 +6,7 @@ Bir **mikrofona** ihtiyacınız olacak.
 
 ![Bip ve Düt komutlarıyla sola ve sağa hareket eden bir uzaylı](images/whatyouwillmake.gif)
 
---- yıkılma ---
+--- collapse ---
 
 ---
 başlık: Sesli komutlarım nerede saklanıyor?
@@ -15,19 +15,19 @@ başlık: Sesli komutlarım nerede saklanıyor?
 - Bu proje 'makine öğrenimi' adı verilen bir teknolojiyi kullanıyor. Makine öğrenimi sistemleri büyük miktarda veri kullanılarak eğitilir.
 - Bu proje için hesap oluşturmanız veya giriş yapmanız gerekmiyor. Bu proje için, modeli oluşturmak üzere kullandığınız resim örnekleri yalnızca geçici olarak tarayıcınızda (yalnızca bilgisayarınızda) saklanır.
 
---- /yıkılma ---
+--- /collapse ---
 
---- yıkılma ---
+--- collapse ---
 ---
 başlık: YouTube hesabınız yok mu? Videoları indirin!
 ---
 
-Bu projeye ait tüm videoları [indirebilirsiniz](https://rpf.io/p/en/alien-language-go){:target="_blank"}.
+Bu projeye ait tüm videoları [indirebilirsiniz](https://rpf.io/p/tr-TR/alien-language-go){:target="_blank"}.
 
 
---- /yıkılma ---
+--- /collapse ---
 
---- yıkılma ---
+--- collapse ---
 ---
 başlık: Lisans
 ---
@@ -36,7 +36,7 @@ Bu proje hem [Creative Commons Attribution Non-Commercial Share-Alike Lisansı](
 
 Bu projedeki tüm çalışmaları için machinelearningforkids.co.uk'den Dale'e teşekkür etmek istiyoruz.
 
---- /yıkılma ---
+--- /collapse ---
 
 
 
