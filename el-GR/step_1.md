@@ -22,7 +22,7 @@ title: Πού αποθηκεύονται οι ηχογραφήσεις μου;
 title: Δεν υπάρχει πρόβαση στο YouTube; Κάνε λήψη των βίντεο!
 ---
 
-Μπορείς να [κατεβάσεις όλα τα βίντεο γι' αυτό το έργο](https://rpf.io/p/en/alien-language-go){:target="_blank"}.
+Μπορείς να [κατεβάσεις όλα τα βίντεο γι' αυτό το έργο](https://rpf.io/p/el-GR/alien-language-go){:target="_blank"}.
 
 
 --- /collapse ---
@@ -32,7 +32,7 @@ title: Δεν υπάρχει πρόβαση στο YouTube; Κάνε λήψη τ
 title: Άδεια
 ---
 
-Το έργο διαθέτει διπλή άδεια χρήσης σύμφωνα με την άδεια από [Creative Commons Attribution Non-Commercial Share-Alike License](http://creativecommons.org/licenses/by-nc-sa/4.0/){: target = "_ blank"} και από [Apache License Version 2.0](http://www.apache.org/licenses/LICENSE-2.0){: target = "_ blank"}.
+Το έργο διαθέτει διπλή άδεια χρήσης σύμφωνα με την άδεια από [Creative Commons Attribution Non-Commercial Share-Alike License](http://creativecommons.org/licenses/by-nc-sa/4.0/){:target="_blank"} και από [Apache License Version 2.0](http://www.apache.org/licenses/LICENSE-2.0){:target="_blank"}.
 
 Θα θέλαμε να ευχαριστήσουμε τον Dale από το machinelearningforkids.co.uk για όλη τη δουλειά του σε αυτό το έργο.
 
