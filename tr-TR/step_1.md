@@ -9,7 +9,7 @@ Bir **mikrofona** ihtiyacınız olacak.
 --- collapse ---
 
 ---
-başlık: Sesli komutlarım nerede saklanıyor?
+title: Sesli komutlarım nerede saklanıyor?
 ---
 
 - Bu proje 'makine öğrenimi' adı verilen bir teknolojiyi kullanıyor. Makine öğrenimi sistemleri büyük miktarda veri kullanılarak eğitilir.
@@ -19,7 +19,7 @@ başlık: Sesli komutlarım nerede saklanıyor?
 
 --- collapse ---
 ---
-başlık: YouTube hesabınız yok mu? Videoları indirin!
+title: YouTube hesabınız yok mu? Videoları indirin!
 ---
 
 Bu projeye ait tüm videoları [indirebilirsiniz](https://rpf.io/p/tr-TR/alien-language-go){:target="_blank"}.
@@ -29,7 +29,7 @@ Bu projeye ait tüm videoları [indirebilirsiniz](https://rpf.io/p/tr-TR/alien-l
 
 --- collapse ---
 ---
-başlık: Lisans
+title: Lisans
 ---
 
 Bu proje hem [Creative Commons Attribution Non-Commercial Share-Alike Lisansı](http://creativecommons.org/licenses/by-nc-sa/4.0/){:target="_blank"} hem de [Apache Lisansı Sürüm 2.0](http://www.apache.org/licenses/LICENSE-2.0){:target="_blank"} kapsamında çift lisanslıdır.
