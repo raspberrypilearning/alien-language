@@ -8,7 +8,7 @@
 
 Modeliniz artık kelimeleri ayırt edebildiğine göre, onu bir Scratch programında kullanarak bir uzaylıyı kontrol edebilirsiniz.
 
---- task ---
+--- görev ---
 
 + **< Projeye geri dön** bağlantısına tıklayın.
 
@@ -18,31 +18,31 @@ Modeliniz artık kelimeleri ayırt edebildiğine göre, onu bir Scratch program�
 
 + **Scratch 3'te Aç** seçeneğine tıklayın.
 
---- /task ---
+--- /görev ---
 
---- task ---
+--- görev ---
 
 + En üstteki **Proje şablonları** seçeneğine tıklayın ve içine bazı kodlar eklenmiş olan uzaylı karakterini yüklemek için 'Uzaylı dili' projesini seçin.
 
 ![Scratch şablonlarında uzaylı dili projesi seçildi](images/alien-language.png)
 
---- /task ---
+--- /görev ---
 
 Çocuklar için Makine Öğrenimi, yeni eğittiğiniz modeli kullanmanıza olanak sağlamak için Scratch'e bazı özel bloklar ekledi. Bu proje şablonu ayrıca "Bloklarım" bölümünde özel "sola yürü" ve "sağa yürü" blokları da içermektedir. Onları blok listesinin en altında bulabilirsiniz.
 
 ![Menüde Bloklarım ve Resimlerim başlığı altında gösterilen uzaylı dili blokları](images/new-blocks.png)
 
---- task ---
+--- görev ---
 
 + **Uzaylı** karakterini seçtiğinizden emin olun, ardından **Kod** sekmesine tıklayın ve bu kodu ekleyin. (Mevcut kodu olduğu gibi bırakın!) ![Uzaylıyı kontrol etmek için kod ekleyin: Bayrağa tıklandığında dinlemeye başla. Sol kelimesini duyduğumda, sol de ve sola yürü. Sağ kelimesini duyduğumda, sağ de ve sağa yürü.](images/control-alien-blocks.png)
 
---- /task ---
+--- /görev ---
 
---- task ---
+--- görev ---
 
 + **yeşil bayrağa** tıklayın ve "sol" ve "sağ" için uzaylı kelimelerinizi söyleyin. Uzaylının beklediğiniz gibi hareket ettiğinden emin olun.
 
---- /task ---
+--- /görev ---
 
 
 
