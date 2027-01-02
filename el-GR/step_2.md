@@ -8,7 +8,7 @@
 
 --- task ---
 
-+ Πήγαινε στο [machinelearningforkids.co.uk](https://machinelearningforkids.co.uk/){:target="_blank"} με ένα πρόγραμμα περιήγησης ιστού.
++ Πήγαινε στο [machinelearningforkids.co.uk](https://machinelearningforkids.co.uk/){: target = "_ blank"} με ένα πρόγραμμα περιήγησης ιστού.
 
 + Κάνε κλικ στο **Ξεκίνα**.
 
